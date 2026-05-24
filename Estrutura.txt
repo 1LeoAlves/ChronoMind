@@ -1,0 +1,37 @@
+ChronoMind/
+│
+├── src/
+│   │
+│   ├── ui/
+│   │   ├── windows/
+│   │   ├── dialogs/
+│   │   ├── widgets/
+│   │   └── styles/
+│   │
+│   ├── controllers/
+│   │
+│   ├── services/
+│   │
+│   ├── database/
+│   │   └── migrations/
+│   │
+│   ├── models/
+│   │
+│   ├── utils/
+│   │
+│   └── include/
+│       ├── database/
+│       ├── services/
+│       ├── models/
+│       └── ui/
+│
+├── assets/
+│   ├── css/
+│   ├── images/
+│   └── glade/
+│
+├── build/
+│
+├── docs/
+│
+└── tests/

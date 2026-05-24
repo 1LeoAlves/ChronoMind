@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\database",
+    "\\src\\include",
+    "\\src\\include\\controllers",
+    "\\src\\include\\database",
+    "\\src\\include\\models",
+    "\\src\\include\\services",
+    "\\src\\include\\ui",
+    "\\src\\utils"
+  ],
+  "SelectedNode": "\\src\\database\\connection.c",
+  "PreviewInSolutionExplorer": false
+}
